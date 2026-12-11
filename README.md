@@ -13,7 +13,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). Create a local workspace with an email address and an eight-character password, then add a document. The same email and password unlock that vault in this browser later. No account server or email service is required.
 
-For a quick demo, upload [`examples/employee-handbook.md`](./examples/employee-handbook.md) and ask about paid time off, receipt thresholds, or review dates. [`DEMO_SCRIPT.md`](./DEMO_SCRIPT.md) has a short recording outline.
+For a quick demo, upload [`examples/employee-handbook.md`](./examples/employee-handbook.md) and ask about paid time off, receipt thresholds, or review dates. [`DEMO_SCRIPT.md`](./DEMO_SCRIPT.md) has a short recording outline. [`ViralLens_Demo.mp4`](./ViralLens_Demo.mp4) is the narrated illustrated walkthrough of upload, cited answers, version replacement, deletion, and the privacy trade-off.
 
 For optional generated answers, copy `.env.example` to `.env.local`, add an OpenAI API key, and set `OPENAI_MODEL` to a model available to your account. Restart the dev server. Without a key, retrieval still works and Folio returns source-based extracts. Never commit `.env.local`.
 

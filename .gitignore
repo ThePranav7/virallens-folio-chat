@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.vercel/
+out/
+coverage/
+public/pdf.worker.min.mjs
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+Thumbs.db
+.DS_Store
